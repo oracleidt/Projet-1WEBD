@@ -1,3 +1,4 @@
+// par Adam D. et Boubacar B. D.
 import { rechercherFilms, recupererFilm } from "./api.js";
 import { creerCarte } from "./carte.js";
 
